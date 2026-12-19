@@ -18,11 +18,6 @@ print('a')
 
 ![Output Screenshot](outputs/character_literals.png)
 
-```text
-T
-a
-```
-
 ## Result
 
 Thus, the Python program to print the character literals `'T'` and `'a'` was executed successfully and the output was verified.

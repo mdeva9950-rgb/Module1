@@ -19,11 +19,6 @@ print(men_stepped_on_the_moon)
 
 ![Output Screenshot](outputs/string_literals.png)
 
-```text
-Enter a string: 12
-12
-```
-
 ## Result
 
 Thus, the Python program to read a string from the user and print it was executed successfully and the output was verified.

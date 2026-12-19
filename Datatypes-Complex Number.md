@@ -28,14 +28,6 @@ print("Imaginary part:", x.imag)
 
 ![Output Screenshot](outputs/complex_number.png)
 
-```text
-Enter the real part: 3
-Enter the imaginary part: 4
-Complex number: (3+4j)
-Real part: 3.0
-Imaginary part: 4.0
-```
-
 ## Result
 
 Thus, the Python program to create a complex number from two integers and display its real and imaginary parts was executed successfully and the output was verified.

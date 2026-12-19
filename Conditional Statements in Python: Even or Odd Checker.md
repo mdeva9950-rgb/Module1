@@ -26,18 +26,6 @@ else:
 
 ![Output Screenshot](outputs/even_or_odd_checker.png)
 
-**Test Case 1:**
-```text
-Enter a number: 4
-EVEN
-```
-
-**Test Case 2:**
-```text
-Enter a number: 7
-ODD
-```
-
 ## Result
 
 Thus, the Python program to check whether a given number is even or odd using `if...else` statements was executed successfully and the output was verified.

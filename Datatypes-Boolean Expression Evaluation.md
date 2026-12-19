@@ -32,13 +32,6 @@ print("d:", d)
 
 ![Output Screenshot](outputs/boolean_expression_evaluation.png)
 
-```text
-a is False
-b is True
-c: 2
-d: 9
-```
-
 ## Result
 
 Thus, the Python program to evaluate and print boolean and arithmetic expressions involving `True` and `False` was executed successfully and the output was verified.
