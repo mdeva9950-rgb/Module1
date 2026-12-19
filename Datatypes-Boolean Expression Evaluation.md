@@ -30,6 +30,8 @@ print("d:", d)
 
 ## Output
 
+![Output Screenshot](outputs/boolean_expression_evaluation.png)
+
 ```text
 a is False
 b is True

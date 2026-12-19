@@ -24,6 +24,8 @@ else:
 
 ## Output
 
+![Output Screenshot](outputs/even_or_odd_checker.png)
+
 **Test Case 1:**
 ```text
 Enter a number: 4

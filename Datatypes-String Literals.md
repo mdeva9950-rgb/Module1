@@ -17,6 +17,8 @@ print(men_stepped_on_the_moon)
 
 ## Output
 
+![Output Screenshot](outputs/string_literals.png)
+
 ```text
 Enter a string: 12
 12

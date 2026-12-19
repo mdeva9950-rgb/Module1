@@ -16,6 +16,8 @@ print('a')
 
 ## Output
 
+![Output Screenshot](outputs/character_literals.png)
+
 ```text
 T
 a
